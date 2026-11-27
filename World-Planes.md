@@ -1,3 +1,5 @@
+[Home](https://github.com/Santuswill/UE_World2D/wiki/Home) › [1. Getting Started](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) › **Section 1.3**
+
 ## 1.3 · World planes
 
 Choose a plane before placing the first wall. A World2D position has two components: the first moves right in the selected plane, and the second moves up. The plane determines which Unreal world axes those directions follow.
@@ -24,4 +26,4 @@ For a side-view jump, start with **Front XZ** or **Right YZ**, configure the mov
 
 Starting at the origin, feed **(1, 0)** into **Add Movement Input 2D**. The player should travel right on screen. In the top-down room, **(0, 1)** should move the player toward the top, along world +Y. If the collision debug outline moves in the expected world direction but the view looks wrong, inspect the active camera's plane before changing the input mappings.
 
-[Chapter overview](https://github.com/ChenyangZhang4/UE_World2D/wiki/Getting-Started) · [Next: Coordinates, Units, Pivots and Scale](https://github.com/ChenyangZhang4/UE_World2D/wiki/Coordinates-Units-Pivots-and-Scale)
+[Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Next: Coordinates, Units, Pivots and Scale](https://github.com/Santuswill/UE_World2D/wiki/Coordinates-Units-Pivots-and-Scale)

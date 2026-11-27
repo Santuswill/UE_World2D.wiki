@@ -1,3 +1,5 @@
+[Home](https://github.com/Santuswill/UE_World2D/wiki/Home) › [1. Getting Started](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) › **Section 1.1**
+
 ## 1.1 · Installation and project setup
 
 This guide uses **World2D 0.173.0** with **Unreal Engine 5.8**. The example uses the core World2D plugin. All gameplay in this chapter is authored in Blueprints.
@@ -29,4 +31,4 @@ If World2D is already installed and compiled for your editor, start at step 4. A
 | Unreal reports a missing or incompatible module | Check the engine version and the first build error for the project's Editor target. |
 | The Prefab opens but the Image is blank | Select the Image, assign a texture with visible pixels, and press **Shift+F** with the viewport or Outliner focused. |
 
-[Chapter overview](https://github.com/ChenyangZhang4/UE_World2D/wiki/Getting-Started) · [Next: Your First Playable Scene](https://github.com/ChenyangZhang4/UE_World2D/wiki/Your-First-Playable-Scene)
+[Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Next: Your First Playable Scene](https://github.com/Santuswill/UE_World2D/wiki/Your-First-Playable-Scene)

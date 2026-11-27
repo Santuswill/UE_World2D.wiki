@@ -1,3 +1,5 @@
+[Home](https://github.com/Santuswill/UE_World2D/wiki/Home) › [1. Getting Started](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) › **Section 1.2**
+
 ## 1.2 · Your first playable scene
 
 Build a top-down room with a fixed camera. The player starts at the center. Holding **D** moves the player into a vertical wall. Holding **W** moves the player toward the top of the screen. The floor, wall and player can all use the same opaque square texture with different tints.
@@ -67,4 +69,4 @@ Start **Play In Editor** at the default Player Start and click inside the game v
 | The player passes through the wall | Check the wall's profile, both bodies' planes, and whether the Pawn's root is the World2D Collision component. |
 | The player cannot move anywhere | Check that the large floor Image is set to **NoCollision**. |
 
-[Chapter overview](https://github.com/ChenyangZhang4/UE_World2D/wiki/Getting-Started) · [Next: World Planes](https://github.com/ChenyangZhang4/UE_World2D/wiki/World-Planes)
+[Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Next: World Planes](https://github.com/Santuswill/UE_World2D/wiki/World-Planes)

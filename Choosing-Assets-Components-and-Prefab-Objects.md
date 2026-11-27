@@ -1,3 +1,5 @@
+[Home](https://github.com/Santuswill/UE_World2D/wiki/Home) › [1. Getting Started](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) › **Section 1.5**
+
 ## 1.5 · Choosing assets, components and Prefab objects
 
 The first room uses the same texture three times. Its file is a **content asset**. The floor and wall are **objects in a Prefab**, each with its own position, size, tint and collision settings. The player is a **Pawn** whose **components** provide the body, visual, movement and camera. These choices determine where you edit a setting and which game objects share it.
@@ -26,4 +28,4 @@ A collectible drawn into a room illustration can be an **Image Region**. Its cli
 
 Choose the wall in `PF_FirstRoom` and change its tint. The floor can keep its own tint even though both use the same texture. Spawn two copies of the Prefab and each starts with the authored wall settings. For a door that can open independently in each room, keep the open state on the corresponding runtime instance or its door Actor. That preserves the asset as the starting definition for the next room.
 
-[Chapter overview](https://github.com/ChenyangZhang4/UE_World2D/wiki/Getting-Started) · [Return to the Wiki home](https://github.com/ChenyangZhang4/UE_World2D/wiki/Home)
+[Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Return to the Wiki home](https://github.com/Santuswill/UE_World2D/wiki/Home)

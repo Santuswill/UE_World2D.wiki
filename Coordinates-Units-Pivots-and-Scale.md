@@ -1,3 +1,5 @@
+[Home](https://github.com/Santuswill/UE_World2D/wiki/Home) › [1. Getting Started](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) › **Section 1.4**
+
 ## 1.4 · Coordinates, units, pivots and scale
 
 When an image appears too large or floats above its collider, inspect four values together: where the object is anchored, how large the image is drawn, which point on the image sits at the anchor, and what transform it inherits.
@@ -28,4 +30,4 @@ For a raw texture, width and height can be entered independently. To preserve it
 
 For an unrotated room placed at world **(1000, 0, 0)** with unit scale and its pivot at local zero, the Top XY wall at local **(200, 0)** appears at world **(1200, 0, 0)**. Parent rotation or scale changes that result. When diagnosing a mismatch, begin at unit component scale and **Draw Size Scale = 1**. In the Prefab editor, enable **Draw Bounds** and **Collision Shapes**. Hold **M** and drag across the wall to measure its width in centimeters.
 
-[Chapter overview](https://github.com/ChenyangZhang4/UE_World2D/wiki/Getting-Started) · [Next: Choosing Assets, Components and Prefab Objects](https://github.com/ChenyangZhang4/UE_World2D/wiki/Choosing-Assets-Components-and-Prefab-Objects)
+[Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Next: Choosing Assets, Components and Prefab Objects](https://github.com/Santuswill/UE_World2D/wiki/Choosing-Assets-Components-and-Prefab-Objects)
