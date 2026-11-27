@@ -26,6 +26,6 @@ Build levels in the Prefab Editor, animate characters, define how they move and 
 
 ## Getting Started
 
-**Documented version:** World2D 0.173.0 for Unreal Engine 5.8.
+**Documented version:** World2D 1.0.0 for Unreal Engine 5.8.
 
 Open [[Getting Started]] to build your first playable room with Blueprints. You will spawn a Prefab, move a Pawn with WASD, and test it against a blocking wall.
