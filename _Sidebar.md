@@ -1,5 +1,5 @@
 - [Wiki Home](https://github.com/Santuswill/UE_World2D/wiki/Home)
-- **[1. Getting Started](https://santuswill.github.io/UE_World2D/)**
+- **[1. Getting Started](https://santuswill.github.io/UE_World2D/getting-started/)**
   - [1.1 Installation and Project Setup](https://santuswill.github.io/UE_World2D/getting-started/installation/)
   - [1.2 Your First Playable Scene](https://santuswill.github.io/UE_World2D/getting-started/first-scene/)
   - [1.3 World Planes and Coordinates](https://santuswill.github.io/UE_World2D/getting-started/world-planes-and-coordinates/)
