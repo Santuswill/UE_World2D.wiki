@@ -6,12 +6,16 @@ These steps are for Unreal Engine 5.8.
 
 ### Install World2D
 
+> [!IMPORTANT]
+> If you are installing the source ZIP, install the Unreal C++ toolchain before opening the project. Unreal uses it to compile the plugin.
+
 1. Close the editor. Open the folder that contains your `.uproject` file.
 2. Copy the `World2D` folder into `Plugins`. If your project has no `Plugins` folder, create one. The file should now be at `YourProject/Plugins/World2D/World2D.uplugin`.
-3. Double-click the `.uproject` file. If Unreal asks to rebuild the plugin, click **Yes**. A source build needs the Unreal C++ toolchain.
+3. Double-click the `.uproject` file. If Unreal asks to rebuild the plugin, click **Yes**.
 4. In **Edit → Plugins**, check that **World2D** is enabled. Restart if prompted.
 
-To check the installation, right-click an empty spot in the **Content Browser**. Look for **World2D** in the menu.
+> [!TIP]
+> Right-click an empty spot in the **Content Browser**. If **World2D** appears in the asset menu, the editor has loaded the plugin.
 
 （建议配图：左图展开工程目录，在同一层看到 .uproject 和 Plugins，并展开到 World2D.uplugin；右图圈出内容浏览器空白处右键菜单中的 World2D。）
 

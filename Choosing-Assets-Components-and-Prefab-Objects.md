@@ -1,10 +1,13 @@
-[Home](https://github.com/Santuswill/UE_World2D/wiki/Home) › [1. Getting Started](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) › **Section 1.5**
+[Home](https://github.com/Santuswill/UE_World2D/wiki/Home) › [1. Getting Started](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) › **Section 1.4**
 
-## 1.5 · Choosing assets, components and Prefab objects
+## 1.4 · Choosing Assets, Components and Prefab Objects
 
 ### A floor and a wall
 
-Open `PF_FirstScene` and select **Wall** in the **World2D Outliner**. The **Image** object stores the wall's **Draw Size** and **Tint**. Try changing its tint in **Details**. Only the wall changes color. Its **BlockAll** collision preset makes the wall solid.
+Open `PF_FirstScene` and select `Wall` in the **World2D Outliner**. This **Image** object stores the wall's **Draw Size** and **Tint**. Its `BlockAll` collision preset makes the wall solid.
+
+> [!TIP]
+> Change the wall’s **Tint** in **Details**. The wall changes color and the floor keeps its original tint. Each Image object stores its own settings.
 
 ### A player
 
@@ -18,4 +21,4 @@ For a heart that drops into the scene, use an **Actor** with a World2D visual an
 
 If the heart is drawn into a background and clicking it just opens a description, add an **Image Region** over it. Put the description in the region's **Data** and read it on click. **Data** uses Unreal's **Instanced Struct**, so you can choose a struct with the fields your item needs. UE 5.8 includes this type even when the legacy **Struct Utils** plugin is off.
 
-[Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Return to the Wiki home](https://github.com/Santuswill/UE_World2D/wiki/Home)
+[Previous: World Planes and Coordinates](https://github.com/Santuswill/UE_World2D/wiki/World-Planes-and-Coordinates) · [Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Return to the Wiki home](https://github.com/Santuswill/UE_World2D/wiki/Home)
