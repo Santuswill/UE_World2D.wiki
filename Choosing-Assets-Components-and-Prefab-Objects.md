@@ -8,7 +8,7 @@ Open `PF_FirstScene` and select **Wall** in the **World2D Outliner**. The **Imag
 
 ### A player
 
-Open `PF_FirstScenePlayer` to change how the green square looks. To change how fast it moves, open `BP_FirstScenePawn`, select **World2D Movement** in **Components**, and edit **Max Control Speed** in **Details**.
+Open `BP_FirstScenePawn`. To change the green square's size or color, select **World2D Component** in **Components** and edit **Draw Size** or **Tint** in **Details**. To change how fast it moves, select **World2D Movement** and edit **Max Control Speed**.
 
 （建议配图：并排展示两处操作。左侧在场景 Prefab 中选中 Wall，圈出 Tint；右侧在 Pawn 蓝图中选中 World2D Movement，圈出 Max Control Speed。）
 

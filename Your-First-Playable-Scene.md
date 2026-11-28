@@ -27,18 +27,21 @@ If the collision preset is grayed out, turn off **Use Asset Settings** in the **
 
 ### Make the player
 
-1. In `FirstScene`, create another **World2D Prefab** named `PF_FirstScenePlayer`. Open it and add one **Image** as above. Leave **Texture** empty and **Location** at the origin. Set **Draw Size** to **(40, 40)**, **Pivot** to **(0.5, 0.5)**, **Tint** to bright green, **Layer Name** to **World**, and the collision preset to **NoCollision**. Save the Prefab.
-2. In the **Content Browser**, right-click and choose **Blueprint Class → Pawn**. Name it `BP_FirstScenePawn` and double-click it.
-3. In the Blueprint's **Components** panel, click **Add** to find each component below. Select the component in the tree to edit its **Details** on the right.
+1. In the **Content Browser**, open `FirstScene`, right-click an empty spot, and choose **Blueprint Class → Pawn**. Name it `BP_FirstScenePawn` and double-click it.
+2. In the Blueprint's **Components** panel, click **Add** to find each component below. Select the component in the tree to edit its **Details** on the right.
 
 | Component | What to set |
 | --- | --- |
 | World2D Collision | Drag it onto **DefaultSceneRoot** to make it the root. Set **Transform Plane** to **Top XY**. Expand **Shape**, choose **Circle**, and set its radius to **20**. Set **Collision Presets** to **BlockAllDynamic**. |
-| World2D Component | Add it under the collision root and leave its relative **Location** at **(0, 0, 0)**. Set **Animation Mode** to **Direct**, **Source Type** to **Prefab**, and **Prefab** to `PF_FirstScenePlayer`. The green square follows the collision root. |
+| World2D Component | Add it under the collision root and leave its relative **Location** at **(0, 0, 0)**. Set **Animation Mode** to **Direct** and **Source Type** to **Texture**. In **Source → Texture**, select Unreal's built-in `WhiteSquareTexture`. |
 | World2D Movement | Set **Motion Mode** to **Floating**, **Max Control Speed** to **300**, and **Control Collision Response** to **Slide**. |
 | World2D Camera | Set **Plane** to **Top XY** and **Ortho Width** to **1200**. Turn on **Auto Activate When Possessed**. To keep the camera still, turn off **Enable Follow** and **Use Owner Location**. Leave **Camera Center** at **(0, 0)**. |
 
-（建议配图：左图在玩家 Prefab 中显示绿色方块及其 Draw Size、Tint；右图在 Pawn 蓝图中选中 World2D Component，同时露出作为根的 World2D Collision、Source Type = Prefab 和 PF_FirstScenePlayer。）
+If the texture picker does not show `WhiteSquareTexture`, open its settings, enable **Show Engine Content**, and search again.
+
+With **World2D Component** selected, set **Draw Size** to **(40, 40)**, **Pivot** to **(0.5, 0.5)**, and **Tint** to bright green. Keep **Size Mode** at **World Units** and **Layer Name** at **World**. The square is now centered on the Pawn's circular collision shape.
+
+（建议配图：在 Pawn 蓝图的 Components 树中选中碰撞根下的 World2D Component。右侧圈出 WhiteSquareTexture、Draw Size、Pivot 和绿色 Tint；配一张试玩时绿色方块位于蓝色地面上的小图。）
 
 ### Connect WASD
 
