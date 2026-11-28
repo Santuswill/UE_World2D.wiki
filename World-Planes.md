@@ -2,7 +2,7 @@
 
 ## 1.3 · World planes
 
-Choose **Top XY** to look down on the scene. For a side-scroller where the player jumps upward along the world's Z axis, choose **Front XZ**.
+Open your Prefab and click **Prefab Settings** in the top toolbar. In the right-hand **Details** panel, expand **Prefab** and find **Plane**. Choose **Top XY** for a top-down scene or **Front XZ** for a side-scroller where the player jumps along the world's Z axis.
 
 | Plane | Right on screen | Up on screen |
 | --- | --- | --- |
@@ -12,6 +12,6 @@ Choose **Top XY** to look down on the scene. For a side-scroller where the playe
 
 （建议配图：用同一角色并排展示三种平面。每格只画向右、向上两支箭头，写上对应的世界轴。）
 
-In the tutorial, set the **Prefab**, the Pawn's **World2D Collision** root, and the **World2D Camera** to **Top XY**. If movement looks right in the Prefab but wrong in play, check the camera's plane first.
+For the first scene, use **Top XY** in both Prefabs. Then open `BP_FirstScenePawn`. In **Components**, select **World2D Collision** and check **Transform Plane** in **Details**. Select **World2D Camera** and check **Plane**. Both should read **Top XY**.
 
 [Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Next: Coordinates, Units, Pivots and Scale](https://github.com/Santuswill/UE_World2D/wiki/Coordinates-Units-Pivots-and-Scale)

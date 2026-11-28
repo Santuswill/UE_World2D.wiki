@@ -1,6 +1,6 @@
 [Home](https://github.com/Santuswill/UE_World2D/wiki/Home) › **Chapter 1 · Getting Started**
 
-Move a player with WASD and slide along a wall. You can build the whole scene in Blueprints with one square texture.
+Build a small scene from three colored rectangles in World2D 0.174.0 or later. Use Blueprints to move the green player with WASD and slide along the wall.
 
 ## In this chapter
 

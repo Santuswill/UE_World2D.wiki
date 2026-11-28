@@ -4,13 +4,13 @@
 
 ### A floor and a wall
 
-In `PF_FirstScene`, the floor and wall share one **Texture** asset. Each **Image** in the Prefab has its own size, tint, and collision profile. Change the wall's tint and the floor keeps its color. An Image with **BlockAll** already gives you a solid wall.
+Open `PF_FirstScene` and select **Wall** in the **World2D Outliner**. The **Image** object stores the wall's **Draw Size** and **Tint**. Try changing its tint in **Details**. Only the wall changes color. Its **BlockAll** collision preset makes the wall solid.
 
 ### A player
 
-Use a **Pawn** Blueprint for the player. Its World2D components draw the character, move it, and stop it at the wall. Open the Pawn when you want to change how the player moves.
+Open `PF_FirstScenePlayer` to change how the green square looks. To change how fast it moves, open `BP_FirstScenePawn`, select **World2D Movement** in **Components**, and edit **Max Control Speed** in **Details**.
 
-（建议配图：用三张小截图依次标出内容浏览器里的共享纹理、Prefab 里的 Wall、Pawn 里的 Movement 组件。每张圈出读者要点的对象。）
+（建议配图：并排展示两处操作。左侧在场景 Prefab 中选中 Wall，圈出 Tint；右侧在 Pawn 蓝图中选中 World2D Movement，圈出 Max Control Speed。）
 
 ### A pickup
 
