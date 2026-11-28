@@ -1,6 +1,6 @@
-- [Home](https://github.com/Santuswill/UE_World2D/wiki/Home)
-- **[1. Getting Started](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started)**
-  - [1.1 Installation and Project Setup](https://github.com/Santuswill/UE_World2D/wiki/Installation-and-Project-Setup)
-  - [1.2 Your First Playable Scene](https://github.com/Santuswill/UE_World2D/wiki/Your-First-Playable-Scene)
-  - [1.3 World Planes and Coordinates](https://github.com/Santuswill/UE_World2D/wiki/World-Planes-and-Coordinates)
-  - [1.4 Choosing Assets, Components and Prefab Objects](https://github.com/Santuswill/UE_World2D/wiki/Choosing-Assets-Components-and-Prefab-Objects)
+- [Wiki Home](https://github.com/Santuswill/UE_World2D/wiki/Home)
+- **[1. Getting Started](https://santuswill.github.io/UE_World2D/)**
+  - [1.1 Installation and Project Setup](https://santuswill.github.io/UE_World2D/getting-started/installation/)
+  - [1.2 Your First Playable Scene](https://santuswill.github.io/UE_World2D/getting-started/first-scene/)
+  - [1.3 World Planes and Coordinates](https://santuswill.github.io/UE_World2D/getting-started/world-planes-and-coordinates/)
+  - [1.4 Choosing Assets, Components and Prefab Objects](https://santuswill.github.io/UE_World2D/getting-started/assets-components-and-prefab-objects/)

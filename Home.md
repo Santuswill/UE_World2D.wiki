@@ -4,6 +4,8 @@ World2D brings a dedicated 2D rendering pipeline and an integrated 2D game devel
 
 Build levels in the Prefab Editor, animate characters, define how they move and collide, and give them routes and senses through Blueprint. These systems share the same 2D world and work with Unreal Actors and components across side-scrolling action games, top-down adventures, roguelikes, and strategy games.
 
+**[Read the World2D documentation](https://santuswill.github.io/UE_World2D/)** · Start with *Getting Started* to build a playable scene in Blueprints.
+
 ## Key Features
 
 ### Dedicated 2D Rendering
@@ -23,9 +25,3 @@ Build levels in the Prefab Editor, animate characters, define how they move and 
 - **Navigation & Perception** — Give characters patrol routes, roaming areas, sight, and hearing.
 - **Cameras & Minimaps** — Frame the action and show the same world in a live minimap.
 - **Checkpoints** — Save and restore Prefab instance state, including collected items and defeated enemies.
-
-## Getting Started
-
-**Documented version:** World2D 1.0.0 for Unreal Engine 5.8.
-
-Open [[Getting Started]] to build your first playable room with Blueprints. You will spawn a Prefab, move a Pawn with WASD, and test it against a blocking wall.
