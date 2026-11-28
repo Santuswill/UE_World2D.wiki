@@ -17,12 +17,28 @@ To check the installation, right-click an empty spot in the **Content Browser**.
 
 ### Which plugins does World2D use?
 
-Unreal enables these dependencies with World2D. Keep **Procedural Mesh Component** enabled for the game. The editor also uses **Data Validation** to check assets and **Toolset Registry** for its MCP tools.
+Unreal enables three plugins with World2D.
+
+- **Procedural Mesh Component** gives World2D components the mesh they draw at runtime.
+- **Data Validation** lets the editor check World2D assets for setup errors.
+- **Toolset Registry** makes World2D’s editor tools available through MCP.
+
+**Instanced Struct** (`FInstancedStruct`) lets each Prefab object store its own kind of **Data**. For example, a pickup can store an item name and a quantity. UE 5.8 includes the type and its editor picker, so you can leave the legacy **Struct Utils** plugin off.
 
 ### Find the project settings
 
-Open **Edit → Project Settings → Plugins → World2D**. Under **Layers → Layer Groups**, expand **Default** to see the **Background** and **World** layers used in the next section. The defaults work for your first scene.
+Open **Edit → Project Settings → Plugins → World2D**. The defaults work for your first scene.
 
-（建议配图：左侧选中 Plugins 下的 World2D，右侧展开 Layers → Layer Groups → Default，圈出 Background 和 World。）
+- **Layers** — Choose what draws in front and how each layer scrolls as the camera moves. The first scene uses **Background** and **World** in the **Default** layer group.
+- **Lighting** — Set the default lighting for a scene and the maximum lighting resolution for games and previews.
+- **Highlight** — Choose the outline styles objects can use when highlighted.
+- **Collision** — Set the grid cell size World2D uses to find nearby collision shapes.
+- **Picking** — Set the grid cell size World2D uses to find selectable objects under the pointer.
+- **Map View** — Set up map presets and the grid used to find objects in a map view.
+- **Instances** — Choose when managed objects load or unload and how much of that work can happen per frame.
+- **Tile Editor** — Change the spacing, color, and thickness of the tile editor’s grid lines.
+- **Fallback** — Choose the axis World2D sorts objects along when their layer name has no sorting rule.
+
+（建议配图：左侧选中 Plugins → World2D，右侧保留九个分类标题；只展开 Layers → Layer Groups → Default，标出下一节会用到的 Background 和 World。）
 
 [Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Next: Your First Playable Scene](https://github.com/Santuswill/UE_World2D/wiki/Your-First-Playable-Scene)
