@@ -1,15 +1,13 @@
 [Home](https://github.com/Santuswill/UE_World2D/wiki/Home) › **Chapter 1 · Getting Started**
 
-Build a top-down room in Blueprints with one square texture. Move the player with WASD and slide along a wall.
+Move a player with WASD and slide along a wall. You can build the whole scene in Blueprints with one square texture.
 
 ## In this chapter
 
-| Section | What you will do |
-| --- | --- |
-| [1.1 · Installation and Project Setup](https://github.com/Santuswill/UE_World2D/wiki/Installation-and-Project-Setup) | Enable World2D and create a Prefab. |
-| [1.2 · Your First Playable Scene](https://github.com/Santuswill/UE_World2D/wiki/Your-First-Playable-Scene) | Build and play the room. Start here if World2D is installed. |
-| [1.3 · World Planes](https://github.com/Santuswill/UE_World2D/wiki/World-Planes) | Choose axes for a top-down or side view. |
-| [1.4 · Coordinates, Units, Pivots and Scale](https://github.com/Santuswill/UE_World2D/wiki/Coordinates-Units-Pivots-and-Scale) | Align artwork with collision. |
-| [1.5 · Choosing Assets, Components and Prefab Objects](https://github.com/Santuswill/UE_World2D/wiki/Choosing-Assets-Components-and-Prefab-Objects) | Decide when a scene object needs an Actor. |
+- [1.1 · Installation and Project Setup](https://github.com/Santuswill/UE_World2D/wiki/Installation-and-Project-Setup) — Install World2D and find its settings.
+- [1.2 · Your First Playable Scene](https://github.com/Santuswill/UE_World2D/wiki/Your-First-Playable-Scene) — Start here if World2D is already installed.
+- [1.3 · World Planes](https://github.com/Santuswill/UE_World2D/wiki/World-Planes) — Choose a top-down or side view.
+- [1.4 · Coordinates, Units, Pivots and Scale](https://github.com/Santuswill/UE_World2D/wiki/Coordinates-Units-Pivots-and-Scale) — See where an image lands when you change its pivot.
+- [1.5 · Choosing Assets, Components and Prefab Objects](https://github.com/Santuswill/UE_World2D/wiki/Choosing-Assets-Components-and-Prefab-Objects) — Decide what to use for scenery, a player, or a pickup.
 
-（建议配图：一张完成后的俯视房间试玩截图，用三个简短英文标注分别指向玩家、地面和阻挡墙。）
+（建议配图：使用 1.2 的实际试玩画面。让玩家靠在墙的左侧，用一个向上的箭头标出贴墙滑动的方向。）

@@ -2,14 +2,20 @@
 
 ## 1.5 · Choosing assets, components and Prefab objects
 
-| Example | Use | What belongs there |
-| --- | --- | --- |
-| Floor and wall | **Image** objects in the room Prefab | Share one texture asset. Set size, tint, and collision on each Image. The wall can block the player directly. |
-| Player | **Pawn** Blueprint with World2D components | The Pawn handles input. Its components provide collision, movement, visuals, and the camera. |
-| Dropped heart | **Actor** Blueprint with a World2D visual and collision component | Each heart detects overlap, restores health, and disappears. All hearts can share one spinning **Sequence** asset. |
+### A floor and a wall
 
-（建议配图：横向对照内容浏览器中的纹理或 Sprite 资产、Prefab 内 Wall 的 Details、玩家 Pawn 的组件树；用同一配色标出三处的编辑对象。）
+In `PF_FirstScene`, the floor and wall share one **Texture** asset. Each **Image** in the Prefab has its own size, tint, and collision profile. Change the wall's tint and the floor keeps its color. An Image with **BlockAll** already gives you a solid wall.
 
-If the collectible is painted into a room illustration and only needs a click, use an **Image Region**. Store its description in the region's **Data** and read it in the click event. Give the pickup an Actor when it needs its own movement or gameplay state.
+### A player
+
+Use a **Pawn** Blueprint for the player. Its World2D components draw the character, move it, and stop it at the wall. Open the Pawn when you want to change how the player moves.
+
+（建议配图：用三张小截图依次标出内容浏览器里的共享纹理、Prefab 里的 Wall、Pawn 里的 Movement 组件。每张圈出读者要点的对象。）
+
+### A pickup
+
+For a heart that drops into the scene, use an **Actor** with a World2D visual and a collision component. When the player overlaps it, restore health and remove that heart. Every heart can share the same spinning **Sequence**.
+
+If the heart is drawn into a background and clicking it just opens a description, add an **Image Region** over it. Put the description in the region's **Data** and read it on click. **Data** uses Unreal's **Instanced Struct**, so you can choose a struct with the fields your item needs. UE 5.8 includes this type even when the legacy **Struct Utils** plugin is off.
 
 [Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Return to the Wiki home](https://github.com/Santuswill/UE_World2D/wiki/Home)

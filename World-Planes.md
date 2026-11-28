@@ -2,16 +2,16 @@
 
 ## 1.3 · World planes
 
-The plane maps right and up on screen to Unreal world axes.
+Choose **Top XY** to look down on the scene. For a side-scroller where the player jumps upward along the world's Z axis, choose **Front XZ**.
 
-| Plane | Right | Up | Typical use |
-| --- | --- | --- | --- |
-| Top XY | +X | +Y | Top-down room |
-| Front XZ | +X | +Z | Side-scrolling platformer |
-| Right YZ | +Y | +Z | Side view along the world's Y axis |
+| Plane | Right on screen | Up on screen |
+| --- | --- | --- |
+| Top XY | +X | +Y |
+| Front XZ | +X | +Z |
+| Right YZ | +Y | +Z |
 
-（建议配图：同一角色在 Top XY、Front XZ、Right YZ 三种视图中的对照图，每格只标屏幕向右和向上的世界轴。）
+（建议配图：用同一角色并排展示三种平面。每格只画向右、向上两支箭头，写上对应的世界轴。）
 
-Use the same plane for the **Prefab**, the player's **World2D Collision** root, and the **World2D Camera**. In the first room, all three use **Top XY**.
+In the tutorial, set the **Prefab**, the Pawn's **World2D Collision** root, and the **World2D Camera** to **Top XY**. If movement looks right in the Prefab but wrong in play, check the camera's plane first.
 
 [Chapter overview](https://github.com/Santuswill/UE_World2D/wiki/Getting-Started) · [Next: Coordinates, Units, Pivots and Scale](https://github.com/Santuswill/UE_World2D/wiki/Coordinates-Units-Pivots-and-Scale)
