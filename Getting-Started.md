@@ -1,6 +1,6 @@
 [Home](https://github.com/Santuswill/UE_World2D/wiki/Home) › **Chapter 1 · Getting Started**
 
-Build a small scene from three colored rectangles in World2D 0.174.0 or later. Use Blueprints to move the green player with WASD and slide along the wall.
+Build a small scene from three colored rectangles in World2D 0.175.0 or later. Use Blueprints to move the green player with WASD and slide along the wall.
 
 ## In this chapter
 

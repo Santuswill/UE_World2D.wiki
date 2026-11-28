@@ -4,7 +4,7 @@
 
 ### Add a floor and a wall
 
-This example uses World2D **0.174.0** or later. You can draw all three shapes with **Draw Size** and **Tint**.
+This example uses World2D **0.175.0** or later. You can draw all three shapes with **Draw Size** and **Tint**.
 
 1. In the **Content Browser**, create and open a folder named `FirstScene`. Right-click an empty spot and choose **World2D → World2D Prefab**. Name it `PF_FirstScene`.
 2. Double-click `PF_FirstScene`. Click **Prefab Settings** in the top toolbar. In the **Details** panel on the right, expand **Prefab** and set **Plane** to **Top XY** (`TopXY`). This gives you a top-down view.
@@ -33,15 +33,13 @@ If the collision preset is grayed out, turn off **Use Asset Settings** in the **
 | Component | What to set |
 | --- | --- |
 | World2D Collision | Drag it onto **DefaultSceneRoot** to make it the root. Set **Transform Plane** to **Top XY**. Expand **Shape**, choose **Circle**, and set its radius to **20**. Set **Collision Presets** to **BlockAllDynamic**. |
-| World2D Component | Add it under the collision root and leave its relative **Location** at **(0, 0, 0)**. Set **Animation Mode** to **Direct** and **Source Type** to **Texture**. In **Source → Texture**, select Unreal's built-in `WhiteSquareTexture`. |
+| World2D Component | Add it under the collision root and leave its relative **Location** at **(0, 0, 0)**. In the right-hand **Details** panel, open **Source**. Set **Animation Mode** to **Direct**, choose **Image** for **Source Type**, and leave **Texture** at **None**. |
 | World2D Movement | Set **Motion Mode** to **Floating**, **Max Control Speed** to **300**, and **Control Collision Response** to **Slide**. |
 | World2D Camera | Set **Plane** to **Top XY** and **Ortho Width** to **1200**. Turn on **Auto Activate When Possessed**. To keep the camera still, turn off **Enable Follow** and **Use Owner Location**. Leave **Camera Center** at **(0, 0)**. |
 
-If the texture picker does not show `WhiteSquareTexture`, open its settings, enable **Show Engine Content**, and search again.
+With **World2D Component** selected, open **World2DCommon** in **Details**. Set **Draw Size** to **(40, 40)**, **Pivot** to **(0.5, 0.5)**, and **Tint** to bright green. Keep **Size Mode** at **World Units** and **Layer Name** at **World**. The square is now centered on the Pawn's circular collision shape.
 
-With **World2D Component** selected, set **Draw Size** to **(40, 40)**, **Pivot** to **(0.5, 0.5)**, and **Tint** to bright green. Keep **Size Mode** at **World Units** and **Layer Name** at **World**. The square is now centered on the Pawn's circular collision shape.
-
-（建议配图：在 Pawn 蓝图的 Components 树中选中碰撞根下的 World2D Component。右侧圈出 WhiteSquareTexture、Draw Size、Pivot 和绿色 Tint；配一张试玩时绿色方块位于蓝色地面上的小图。）
+（建议配图：在 Pawn 蓝图的 Components 树中选中碰撞根下的 World2D Component。右侧展开 Source，标出 Direct、Image 和空的 Texture；展开 World2DCommon，标出 40 × 40 的 Draw Size、居中 Pivot 和绿色 Tint。配一张试玩时绿色方块位于蓝色地面上的小图。）
 
 ### Connect WASD
 
